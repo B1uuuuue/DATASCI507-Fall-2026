@@ -1,0 +1,10 @@
+# Core packages used by the notebook
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+icd9cms
+notebook
+
