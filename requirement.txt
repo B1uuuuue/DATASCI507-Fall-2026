@@ -6,5 +6,10 @@ seaborn
 scipy
 statsmodels
 icd9cms
-notebook
+multipletests
+combinations
+chi2_contingency
+time
+zipfile
+urllib.request
 
